@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17181B"/>
+      <stop offset="100%" stop-color="#262523"/>
+    </linearGradient>
+    <radialGradient id="glow6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 120) rotate(45) scale(380)">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#17181B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain6" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg6)"/>
+  <rect width="512" height="512" fill="url(#glow6)"/>
+  <rect x="108" y="210" width="28" height="112" rx="14" fill="#ECE8E1" fill-opacity="0.55"/>
+  <rect x="160" y="148" width="28" height="220" rx="14" fill="#ECE8E1" fill-opacity="0.82"/>
+  <rect x="212" y="108" width="28" height="288" rx="14" fill="#FF5A1F"/>
+  <rect x="264" y="160" width="28" height="196" rx="14" fill="#ECE8E1" fill-opacity="0.88"/>
+  <rect x="316" y="128" width="28" height="252" rx="14" fill="#FF5A1F" fill-opacity="0.8"/>
+  <rect x="368" y="196" width="28" height="136" rx="14" fill="#ECE8E1" fill-opacity="0.5"/>
+  <rect width="512" height="512" filter="url(#grain6)" opacity="0.7"/>
+  <text x="36" y="468" fill="#ECE8E1" fill-opacity="0.6" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="4">LIVE SESSION</text>
+</svg>

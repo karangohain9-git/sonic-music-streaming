@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg18" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17181B"/>
+      <stop offset="100%" stop-color="#2B2D33"/>
+    </linearGradient>
+    <radialGradient id="glow18" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 120) rotate(45) scale(380)">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#17181B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orb18" x1="120" y1="100" x2="380" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="100%" stop-color="#ECE8E1"/>
+    </linearGradient>
+    <filter id="grain18" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg18)"/>
+  <rect width="512" height="512" fill="url(#glow18)"/>
+  <circle cx="256" cy="196" r="76" fill="url(#orb18)" fill-opacity="0.92"/>
+  <path d="M126 446 C126 350, 184 300, 256 300 C328 300, 386 350, 386 446" fill="url(#orb18)" fill-opacity="0.78"/>
+  <circle cx="256" cy="256" r="216" fill="none" stroke="#ECE8E1" stroke-opacity="0.16" stroke-width="2"/>
+  <rect width="512" height="512" filter="url(#grain18)" opacity="0.7"/>
+</svg>

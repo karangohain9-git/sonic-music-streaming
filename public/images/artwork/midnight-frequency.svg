@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg0" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17181B"/>
+      <stop offset="100%" stop-color="#2A2624"/>
+    </linearGradient>
+    <radialGradient id="glow0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 120) rotate(45) scale(380)">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#17181B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orb0" x1="120" y1="100" x2="380" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="100%" stop-color="#C88D6B"/>
+    </linearGradient>
+    <filter id="grain0" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg0)"/>
+  <rect width="512" height="512" fill="url(#glow0)"/>
+  <path d="M-20 310 C 90 230, 210 380, 320 290 C 420 210, 480 300, 540 250" stroke="#FF5A1F" stroke-width="5" stroke-opacity="0.88" fill="none"/>
+  <path d="M-20 350 C 100 270, 220 420, 330 330 C 430 250, 480 340, 540 290" stroke="#ECE8E1" stroke-width="3" stroke-opacity="0.52" fill="none"/>
+  <path d="M-20 390 C 110 310, 230 460, 340 370 C 440 290, 490 380, 540 330" stroke="#ECE8E1" stroke-width="1.5" stroke-opacity="0.22" fill="none"/>
+  <circle cx="340" cy="170" r="84" fill="url(#orb0)" opacity="0.92"/>
+  <rect width="512" height="512" filter="url(#grain0)" opacity="0.7"/>
+  <text x="36" y="468" fill="#ECE8E1" fill-opacity="0.6" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="4">01 // FREQUENCY</text>
+</svg>

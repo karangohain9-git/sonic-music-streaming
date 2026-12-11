@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1118"/>
+      <stop offset="100%" stop-color="#5B1D3B"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 120) rotate(45) scale(380)">
+      <stop offset="0%" stop-color="#F72585" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#1E1118" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orb2" x1="120" y1="100" x2="380" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F72585"/>
+      <stop offset="100%" stop-color="#B5179E"/>
+    </linearGradient>
+    <filter id="grain2" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg2)"/>
+  <rect width="512" height="512" fill="url(#glow2)"/>
+  
+        <circle cx="256" cy="256" r="176" fill="#0B0C10" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+        <circle cx="256" cy="256" r="142" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+        <circle cx="256" cy="256" r="112" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+        <circle cx="256" cy="256" r="82" fill="none" stroke="#F72585" stroke-opacity="0.35" stroke-width="2"/>
+        <circle cx="256" cy="256" r="56" fill="url(#orb2)"/>
+        <circle cx="256" cy="256" r="14" fill="#1E1118"/>
+      
+  <rect width="512" height="512" filter="url(#grain2)" opacity="0.7"/>
+  <text x="36" y="468" fill="#FFFFFF" fill-opacity="0.58" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="4">STATIC</text>
+</svg>
